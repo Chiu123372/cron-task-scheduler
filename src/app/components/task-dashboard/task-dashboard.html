@@ -1,0 +1,34 @@
+<div class="dashboard">
+
+  <button (click)="goToAdd()">+ Add Task</button>
+
+  <table *ngIf="taskService.tasks.length > 0">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Cron</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let task of taskService.tasks">
+        <td>{{ task.name }}</td>
+        <td>{{ task.description }}</td>
+        <td>{{ task.cronExpression }}</td>
+        <td>{{ task.active ? 'Active' : 'Paused' }}</td>
+        <td>
+          <button (click)="toggle(task.id)">Toggle</button>
+          <button (click)="delete(task.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p *ngIf="taskService.tasks.length === 0">
+    No tasks yet.
+  </p>
+
+</div>

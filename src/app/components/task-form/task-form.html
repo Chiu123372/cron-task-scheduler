@@ -1,0 +1,17 @@
+<div class="form-wrapper">
+  <h2>Add Task</h2>
+
+  <form [formGroup]="taskForm" (ngSubmit)="submit()">
+
+    <input formControlName="name" placeholder="Task Name" />
+
+    <input formControlName="description" placeholder="Description" />
+
+    <input formControlName="cronExpression" placeholder="Cron Expression (e.g. */5 * * * *)" />
+
+    <button type="submit" [disabled]="taskForm.invalid">
+      Save Task
+    </button>
+
+  </form>
+</div>

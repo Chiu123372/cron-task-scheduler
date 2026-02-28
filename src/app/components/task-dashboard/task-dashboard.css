@@ -1,0 +1,62 @@
+.dashboard {
+  text-align: center;
+}
+
+button {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+button:first-child {
+  background-color: #1e88e5;
+  color: white;
+  margin-bottom: 20px;
+}
+
+button:first-child:hover {
+  background-color: #1565c0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background-color: #1e3c72;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+
+td button {
+  margin-right: 5px;
+   background-color: lightskyblue;
+
+   color: black;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+td button:hover {
+  margin-right: 5px;
+     background-color: #9839b4;
+    color: black;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+p {
+  color: #777;
+  margin-top: 20px;
+}
